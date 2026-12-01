@@ -1,0 +1,3 @@
+# 一律以 LF 存放，讓 build.py 在任何電腦上組出相同的 SEIA.html
+* text=auto eol=lf
+*.docx binary

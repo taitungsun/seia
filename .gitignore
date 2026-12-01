@@ -1,0 +1,4 @@
+# 備份檔可能含學生個資，一律不進 repo
+SEIA_*.json
+SEAM_*.json
+IST_*.json
